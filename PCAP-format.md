@@ -1,5 +1,5 @@
 # VLP16 PCAP File Format
-The pcap file format is defined as a standard for capturing packets of network data, as described [here](https://wiki.wireshark.org/Development/LibpcapFileFormat).
+The pcap file format is defined as a standard for capturing packets of network data, described [here](https://wiki.wireshark.org/Development/LibpcapFileFormat).
 
 The data is organized in a binary file consisting of a global header, followed by packets of data each with individual headers.  
 ```
@@ -59,10 +59,18 @@ The data is organized in a binary file consisting of a global header, followed b
 
 ## Data Packet
 ### Single Return Data Packet
-
+![VLP16 Data Packet](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_DataPackets.JPG)
 ### Dual Return Data Packet
+![VLP16 Dual Return Data Packet](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_DoubleAzInterp.JPG)
+
+### Time (uint32)
+Time is in microseconds from the current GPS hour, or in relative time from velodyne power on.
+![Timing Block](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_SingleAzInterp.JPG)
+![Timing Offset](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_TimingTable.JPG)
 
 ### Factory Setting
+![Factory block](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_FactoryBlock.JPG)
 
 ## Position Packet
+![Position Packet](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/fig/Manual_PositionPackets.JPG)
 
