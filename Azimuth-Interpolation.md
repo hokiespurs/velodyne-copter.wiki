@@ -5,7 +5,7 @@ Azimuth data is only provided for every 32nd data point.  The azimuth associated
 - Method 2: Use linear interpolation for every 16th azimuth value, then assign the remaining azimuth values with the previous azimuth value
 - Method 3: Use the given time offsets and perform a linear interpolation for each point based on time.
 
-**Method 3 is chosen as the most accurate**.  Method 1 and 2 can have an error of slightly less than 0.4 and 0.2 degrees, respectively.
+**Method 3 is chosen as the most accurate**.  With a delta Azimuth of 0.4 degrees, Method 1 and 2 can have an error of slightly less than 0.4 and 0.2 degrees, respectively.
 
 ![Azimuth Interpolation Methods](https://github.com/hokiespurs/velodyne-copter/blob/master/doc/pcap/azimuthInterpolationMethods.png)
 
