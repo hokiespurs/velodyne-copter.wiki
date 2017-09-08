@@ -12,9 +12,9 @@ The data is organized in a binary file consisting of a global header, followed b
 | 4 | uint32 | magic_number   | 'A1B2C3D4' means the endianness is correct |
 | 2 | uint16 | version_major  | major number of the file format  |
 | 2 | uint16 | version_minor  | minor number of the file format  |
-| 4 | int32  | thiszone       | correction time in seconds from UTC to local time (Normally 0) |
-| 4 | uint32 | sigfigs        | accuracy of time stamps in the capture (normally set to 0 in practice) |
-| 4 | uint32 | snaplen        | max length of captured packed (normally 65535)  |
+| 4 | int32  | thiszone       | correction time in seconds from UTC to local time (0) |
+| 4 | uint32 | sigfigs        | accuracy of time stamps in the capture (0) |
+| 4 | uint32 | snaplen        | max length of captured packed (65535)  |
 | 4 | uint32 | network        | type of data link (1 = ethernet)  |
 
 ## Packet Header
