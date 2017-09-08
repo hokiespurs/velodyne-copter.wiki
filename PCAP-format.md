@@ -57,5 +57,12 @@ The data is organized in a binary file consisting of a global header, followed b
 | 2 | uint16 | length | number of bytes in packet  |
 | 2 | uint16 | checksum |  |
 
-## Packet Data
+## Data Packet
+### Single Return Data Packet
+
+### Dual Return Data Packet
+
+### Factory Setting
+
+## Position Packet
 
