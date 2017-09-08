@@ -1,3 +1,4 @@
+[VLP16 Manual](http://velodynelidar.com/docs/manuals/VLP-16%20User%20Manual%20and%20Programming%20Guide%2063-9243%20Rev%20A.pdf)
 ## Azimuth Interpolation
 Azimuth data is only provided for every 32nd data point.  The azimuth associated with the other 31 data points must be interpolated.  There are three methods to perform this interpolation, as shown below:
 - Method 1: interpolate by assigning the interpolated azimuth values with the previous azimuth value
